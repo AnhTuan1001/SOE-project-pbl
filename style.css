@@ -9,6 +9,18 @@ body {
     padding: 0;
 }
 
+.my-button {
+  margin: 16px;          /* Space outside the button */
+  padding: 10px 20px;    /* Space inside (top/bottom, left/right) */
+  font-size: 16px;       /* Text size */
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+}
+
 h1 {
   width: 30%;
   font-size: 30px;
